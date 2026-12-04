@@ -1,0 +1,32 @@
+# Core data handling
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+imbalanced-learn
+xgboost
+lightgbm
+catboost
+
+# Statistics and interpretation
+scipy
+statsmodels
+shap
+
+# Model saving
+joblib
+
+# Notebook environment
+jupyter
+ipykernel
+notebook
+
+# Deployment (step 33)
+streamlit
+fastapi
+uvicorn
